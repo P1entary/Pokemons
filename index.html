@@ -1904,7 +1904,7 @@ button{touch-action:manipulation;-webkit-tap-highlight-color:transparent;}
   const $ = (id) => document.getElementById(id);
   const screens = ['home','lobby','battle','result'];
   const state = {
-    apiBase: localStorage.getItem('aether_api_base') || 'http://127.0.0.1:8000',
+    apiBase: localStorage.getItem('aether_api_base') || 'https://pokemons-backend.onrender.com',
     session: null,
     lobbyTimer: null,
     gameTimer: null,
